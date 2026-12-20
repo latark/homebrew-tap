@@ -1,8 +1,8 @@
 class Sessync < Formula
   desc "Sync Claude Code sessions between Macs through your own storage, encrypted"
   homepage "https://github.com/latark/sessync"
-  url "https://github.com/latark/sessync/archive/refs/tags/v3.1.3.tar.gz"
-  sha256 "2fc3e9ebdd789b27e48d72852627ae15cf4a4dc15406c9e3b458a5e48fe6445f"
+  url "https://github.com/latark/sessync/archive/refs/tags/v3.2.0.tar.gz"
+  sha256 "3480f91ad96759e02446831832e8a783ac099711b2f483b883aea5aa3fd49d75"
   license "MIT"
 
   depends_on "jq"
