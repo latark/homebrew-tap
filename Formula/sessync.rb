@@ -1,14 +1,15 @@
 class Sessync < Formula
   desc "Sync Claude Code sessions between Macs through your own storage, encrypted"
   homepage "https://github.com/latark/sessync"
-  url "https://github.com/latark/sessync/archive/refs/tags/v3.2.0.tar.gz"
-  sha256 "3480f91ad96759e02446831832e8a783ac099711b2f483b883aea5aa3fd49d75"
+  url "https://github.com/latark/sessync/archive/refs/tags/v3.2.1.tar.gz"
+  sha256 "10d633601c5f4b394f5765ab451066a7b6a1522093cdb11cb92905b25d423677"
   license "MIT"
 
   depends_on "jq"
   depends_on :macos
   depends_on "rclone"
   depends_on "ripgrep"
+  depends_on "zstd"
 
   def install
     libexec.install "bin", "lib", "uninstall.sh"
